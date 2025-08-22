@@ -47,7 +47,7 @@ export default function Index() {
           <View style={style.container}>
             <TouchableOpacity
               style={style.button1}
-              onPress={() => router.push("/home")}
+              onPress={() => router.replace("/home")}
             >
               <Text style={style.p}>SIGN IN</Text>
             </TouchableOpacity>
@@ -58,7 +58,7 @@ export default function Index() {
           </View>
         </View>
         <View style={style.help}>
-          <Text style={style.pHelp}>Não possui uma conta ? candastre-se</Text>
+          <Text style={style.pHelp}>Não possui uma conta ? cadastre-se</Text>
         </View>
       </View>
     </SafeAreaView>
